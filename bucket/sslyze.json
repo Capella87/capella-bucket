@@ -9,7 +9,6 @@
             "hash": "c17979dc713f2825d81c1bc5e4c195b8a874d6375f999449c131c3c33eaf4a64"
         }
     },
-    "extract_dir": "exe.win-amd64-3.11",
     "bin": "sslyze.exe",
     "checkver": {
         "github": "https://github.com/nabla-c0d3/sslyze"
