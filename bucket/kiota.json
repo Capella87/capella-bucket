@@ -1,5 +1,5 @@
 {
-    "version": "1.39.0",
+    "version": "1.40.0",
     "description": "OpenAPI based HTTP Client code generator",
     "homepage": "https://github.com/microsoft/kiota",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/kiota/releases/download/v1.39.0/win-x64.zip",
-            "hash": "2793356d90dc66925975617440b8b1fb8672c1ba2fadf1086239438755bbd2c6"
+            "url": "https://github.com/microsoft/kiota/releases/download/v1.40.0/win-x64.zip",
+            "hash": "3d9c5f5909c69ca0ccd8e840a255cb1cf46a93a2bdb31cb678bf98622e263fac"
         },
         "32bit": {
-            "url": "https://github.com/microsoft/kiota/releases/download/v1.39.0/win-x86.zip",
-            "hash": "5da08a8ca1cc6cd1f572995186c956e85181f640d602d93df852dc65ec7d4e3c"
+            "url": "https://github.com/microsoft/kiota/releases/download/v1.40.0/win-x86.zip",
+            "hash": "a1d79f5b5aea3b9eb69e8134d38e0ea73166ce9357baee6ccba641ae17323e36"
         }
     },
     "bin": "kiota.exe",
