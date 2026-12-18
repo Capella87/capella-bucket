@@ -1,14 +1,14 @@
 {
-    "version": "48.0.11",
+    "version": "51.0.2",
     "description": "Standalone JIT-style runtime for WebAssembly, using Cranelift",
     "homepage": "https://wasmtime.dev",
     "license": "Apache-2.0",
     "notes": "Configuration file named config.toml is created and saved at $dir\\config directory after the first installation.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.11/wasmtime-v48.0.11-x86_64-windows.zip",
-            "hash": "b4bc72cdbf04e8feee4ea0c16f4bd83fc46ce2136b7c77c99a7c6534b771d12a",
-            "extract_dir": "wasmtime-v48.0.11-x86_64-windows"
+            "url": "https://github.com/bytecodealliance/wasmtime/releases/download/v51.0.2/wasmtime-v51.0.2-x86_64-windows.zip",
+            "hash": "a6f7ecb37e22c52475e2a42577cb3b6ddc6ed5e87647db59a871f18ecb5675bf",
+            "extract_dir": "wasmtime-v51.0.2-x86_64-windows"
         }
     },
     "post_install": [
