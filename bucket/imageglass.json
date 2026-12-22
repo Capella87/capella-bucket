@@ -1,23 +1,24 @@
 {
-    "version": "9.6.1.807",
+    "version": "10.1.0.1221",
     "description": "A lightweight, versatile image viewer",
     "homepage": "https://imageglass.org/",
-    "license": "https://github.com/d2phap/ImageGlass/blob/develop/LICENSE",
+    "license": "GPL-3.0-only",
     "notes": [
-        "If this app does not work maybe you need to clean '$dir\\igconfig.json' file or clear default themes in '$dir\\Themes' directory.",
+        "If this app does not work maybe you need to clean '$dir\\igconfig.json' file or clear default themes in '$dir\\_themes' directory.",
         "To access EXIF data, you need to install 'exiftool' and 'ExifGlass' packages."
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/d2phap/ImageGlass/releases/download/9.6.1.807/ImageGlass_9.6.1.807_x64.zip",
-            "hash": "b0b62dade6238c719c13cfb55a05b4cfaddecff9e4c20af09f923eac2b3344af"
+            "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-x64.zip",
+            "hash": "3445c6902da662f769e1bbd35d9418c9db803f17fd9309438b7cf6421e68fee6",
+            "extract_dir": "ImageGlass_10.1.0.1221_win-x64"
         },
         "arm64": {
-            "url": "https://github.com/d2phap/ImageGlass/releases/download/9.6.1.807/ImageGlass_9.6.1.807_arm64.zip",
-            "hash": "9d8c1aecd79f15e4f11634bf7f9e5889b805d2e8c8fcd949803e6603788bc520"
+            "url": "https://github.com/d2phap/ImageGlass/releases/download/10.1.0.1221/ImageGlass_10.1.0.1221_win-arm64.zip",
+            "hash": "cf63b7e4f23696d3dbed04d4da9868b9132799464859984ddffe490c83e2050e",
+            "extract_dir": "ImageGlass_10.1.0.1221_win-arm64"
         }
     },
-    "extract_dir": "ImageGlass_x64",
     "suggest": {
         "dotnet": "main/dotnet-sdk",
         "exiftool": "main/exiftool",
@@ -28,8 +29,7 @@
         "if (-not $configFileExists) { Add-Content $dir\\igconfig.json '{\"AutoUpdate\": \"0\"}' -Encoding utf8NoBOM }"
     ],
     "bin": [
-        "ImageGlass.exe",
-        "igcmd.exe"
+        "ImageGlass.exe"
     ],
     "shortcuts": [
         [
@@ -39,21 +39,20 @@
     ],
     "persist": [
         "igconfig.json",
-        "Themes",
-        "ThumbnailsCache",
-        "WebUI"
+        "_themes"
     ],
     "checkver": {
-        "github": "https://github.com/d2phap/ImageGlass",
-        "regex": "ImageGlass (?<version>[\\d\\w.]+)"
+        "github": "https://github.com/d2phap/ImageGlass"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/d2phap/ImageGlass/releases/download/$version/ImageGlass_$version_x64.zip"
+                "url": "https://github.com/d2phap/ImageGlass/releases/download/$version/ImageGlass_$version_win-x64.zip",
+                "extract_dir": "ImageGlass_$version_win-x64"
             },
             "arm64": {
-                "url": "https://github.com/d2phap/ImageGlass/releases/download/$version/ImageGlass_$version_arm64.zip"
+                "url": "https://github.com/d2phap/ImageGlass/releases/download/$version/ImageGlass_$version_win-arm64.zip",
+                "extract_dir": "ImageGlass_$version_win-arm64"
             }
         }
     }
