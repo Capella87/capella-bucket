@@ -1,5 +1,5 @@
 {
-    "version": "2.8.0",
+    "version": "2.8.1",
     "description": "A free and open-source software for creating and editing musical instruments based on audio samples, using the SoundFont format",
     "homepage": "https://www.polyphone.io/en",
     "license": "GPL-3.0",
@@ -7,7 +7,7 @@
     "architecture": {
         "64bit": {
             "url": "https://www.polyphone.io/en/software/download?file_id=217#/polyphonedownload.zip",
-            "hash": "5d122345a6c95673ef1721ed1ce16a9ac9b7481ec203b6e4f64484129a71fa53"
+            "hash": "c398ebf97b0749efc6eae661c525871141a043b701af007fd24ca1f4d3a5693e"
         }
     },
     "bin": "polyphone.exe",
